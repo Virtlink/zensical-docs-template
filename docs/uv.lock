@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "zensical", specifier = ">=0.1.5" }]
+requires-dist = [{ name = "zensical", specifier = ">=0.1.6" }]
 
 [[package]]
 name = "jinja2"
